@@ -1,0 +1,43 @@
+running top-1 error rate[0.418051422]
+[Batch 186] time: 15804.0062, d_loss: 1.31716442, g_loss: 4.21129608, d_loss_real: 0.66783696, d_loss_fake: 0.00000289, d_loss_class: 0.64932460, sec/batch: 84.5134, sec/this batch: 72.1050
+running top-1 error rate[0.414495915]
+[Batch 187] time: 15873.6079, d_loss: 0.67987925, g_loss: 3.49068785, d_loss_real: 0.37457204, d_loss_fake: 0.00001776, d_loss_class: 0.30528945, sec/batch: 84.4341, sec/this batch: 69.5992
+running top-1 error rate[0.415350944]
+[Batch 188] time: 15946.2555, d_loss: 1.29302907, g_loss: 2.17999434, d_loss_real: 0.19027013, d_loss_fake: 0.00060483, d_loss_class: 1.10215414, sec/batch: 84.3717, sec/this batch: 72.6470
+running top-1 error rate[0.413697422]
+[Batch 189] time: 16019.7486, d_loss: 1.99799418, g_loss: 2.53007150, d_loss_real: 1.07169557, d_loss_fake: 0.00024184, d_loss_class: 0.92605668, sec/batch: 84.3145, sec/this batch: 73.4923
+running top-1 error rate[0.412685454]
+[Batch 190] time: 16089.4717, d_loss: 1.87439120, g_loss: 2.57837296, d_loss_real: 0.76345420, d_loss_fake: 0.00022756, d_loss_class: 1.11070943, sec/batch: 84.2381, sec/this batch: 69.7224
+
+
+
+running top-1 error rate[0.367711604]
+[Batch 2580] time: 282291.5054, d_loss: 0.83292532, g_loss: 0.83236861, d_loss_real: 0.32988760, d_loss_fake: 0.02850334, d_loss_class: 0.47453436, sec/batch: 109.3729, sec/this batch: 119.3780
+running top-1 error rate[0.368409514]
+[Batch 2581] time: 282410.3575, d_loss: 1.02570975, g_loss: 0.75962198, d_loss_real: 0.13386650, d_loss_fake: 0.02825672, d_loss_class: 0.86358654, sec/batch: 109.3766, sec/this batch: 118.8490
+running top-1 error rate[0.367225409]
+[Batch 2582] time: 282530.3245, d_loss: 1.07664251, g_loss: 1.17844892, d_loss_real: 0.14261851, d_loss_fake: 0.01259055, d_loss_class: 0.92143345, sec/batch: 109.3807, sec/this batch: 119.9663
+
+
+
+running top-1 error rate[0.325122982]
+[Batch 4039] time: 394367.3961, d_loss: 1.30345845, g_loss: 0.34329832, d_loss_real: 0.19210646, d_loss_fake: 0.12423997, d_loss_class: 0.98711205, sec/batch: 97.6157, sec/this batch: 68.9372
+running top-1 error rate[0.324371755]
+[Batch 4040] time: 394437.4384, d_loss: 1.08603835, g_loss: 0.23273292, d_loss_real: 0.17234388, d_loss_fake: 0.23614284, d_loss_class: 0.67755169, sec/batch: 97.6089, sec/this batch: 70.0405
+running top-1 error rate[0.323628038]
+[Batch 4041] time: 394507.9982, d_loss: 1.27389145, g_loss: 0.04906888, d_loss_real: 0.06972822, d_loss_fake: 0.47808719, d_loss_class: 0.72607607, sec/batch: 97.6022, sec/this batch: 70.5589
+running top-1 error rate[0.322266787]
+[Batch 4042] time: 394574.8863, d_loss: 0.88451636, g_loss: 0.17480239, d_loss_real: 0.09490572, d_loss_fake: 0.25844646, d_loss_class: 0.53116417, sec/batch: 97.5946, sec/this batch: 66.8874
+running top-1 error rate[0.321544111]
+[Batch 4043] time: 394641.6511, d_loss: 1.09540462, g_loss: 0.30174476, d_loss_real: 0.13163643, d_loss_fake: 0.26321509, d_loss_class: 0.70055318, sec/batch: 97.5870, sec/this batch: 66.7642
+
+
+running top-1 error rate[0.180843413]
+[Batch 6734] time: 605880.5667, d_loss: 0.68770134, g_loss: 0.47236431, d_loss_real: 0.22434479, d_loss_fake: 0.20683824, d_loss_class: 0.25651827, sec/batch: 89.9600, sec/this batch: 97.3181
+running top-1 error rate[0.180284977]
+[Batch 6735] time: 605967.3376, d_loss: 0.93919373, g_loss: 0.25661534, d_loss_real: 0.24568197, d_loss_fake: 0.44827509, d_loss_class: 0.24523662, sec/batch: 89.9595, sec/this batch: 86.7611
+running top-1 error rate[0.180357128]
+[Batch 6736] time: 606057.3404, d_loss: 0.89584243, g_loss: 0.28290427, d_loss_real: 0.17337844, d_loss_fake: 0.24958491, d_loss_class: 0.47287908, sec/batch: 89.9595, sec/this batch: 90.0018
+running top-1 error rate[0.182303548]
+[Batch 6737] time: 606164.0372, d_loss: 0.93581426, g_loss: 0.24389082, d_loss_real: 0.11322679, d_loss_fake: 0.19272730, d_loss_class: 0.62986016, sec/batch: 89.9620, sec/this batch: 106.6946
+
